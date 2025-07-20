@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 HELP.md
 .gradle
 build/
@@ -35,3 +36,6 @@ out/
 
 ### VS Code ###
 .vscode/
+=======
+/.metadata/
+>>>>>>> 196e09d3403b639a349110159542879137b1c9f4
